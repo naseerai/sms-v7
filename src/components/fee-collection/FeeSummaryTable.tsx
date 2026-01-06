@@ -21,11 +21,11 @@ interface FeeSummaryTableProps {
   hasDiscountPermission?: boolean;
   onEditConcession?: (year: string) => void;
   isReadOnly?: boolean;
-  student: StudentDetails | null;
+  student?: StudentDetails | null;
 }
 
 export function FeeSummaryTable({ data, onPay, onCollectOther, isReadOnly = false, student }: FeeSummaryTableProps) {
-  if (!data || !student) return null;
+  if (!data) return null;
 
   const years = Object.keys(data).sort((a, b) => a.localeCompare(b));
   const sortedTerms = FIXED_TERMS.sort((a, b) => a.name.localeCompare(b.name));

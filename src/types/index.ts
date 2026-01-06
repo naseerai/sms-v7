@@ -10,6 +10,11 @@ export type Term = {
   name: string; // e.g., "Term 1", "Term 2", "Term 3"
   created_at: string;
 };
+export type StudentType = {
+  id: string;
+  name: "NEW" | "EXISTING";
+};
+
 
 // Hardcoded terms for consistency across the application
 export const FIXED_TERMS: Term[] = [
@@ -55,6 +60,11 @@ export type Payment = {
   utr_number: string | null;
   receipt_number: number;
 };
+export type ClassGroup = {
+  id: string;
+  name: string;
+};
+
 
 export type Invoice = {
   id: string; due_date: string; status: 'paid' | 'unpaid'; total_amount: number; paid_amount: number; batch_description: string;

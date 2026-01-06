@@ -1,4 +1,14 @@
 "use client";
+import {
+  AcademicYear,
+  StudentDetails,
+  StudentType,
+  ClassGroup,
+  StudyingYear,
+  Term,
+  FeeStructure,
+  FIXED_TERMS
+} from "@/types";
 
 import { useState, useEffect, useCallback } from "react";
 import { useForm } from "react-hook-form";
@@ -55,7 +65,7 @@ import {
   DialogTitle,
   DialogDescription, // Added DialogDescription here
 } from "@/components/ui/dialog";
-import { AcademicYear, StudentDetails, StudentType, ClassGroup, StudyingYear, Term, FeeStructure, FIXED_TERMS } from "@/types";
+
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { FeeStructureEditor } from "@/components/admin/fee-structure-editor";
 import { CreatableCombobox } from "@/components/admin/creatable-combobox";
